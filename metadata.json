@@ -1,0 +1,6 @@
+{
+  "name": "IZAAN DARK MAX LIVE",
+  "description": "Ultra-premium WinGo 1-minute live analytics, historical pattern intelligence, ensemble forecast dashboard and performance tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
